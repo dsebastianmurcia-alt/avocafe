@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Avocafé | Jabón Exfoliante Natural Colombiano | Monterrey</title>
+  <meta name="description" content="Jabón exfoliante líquido 100% natural de aguacate y café colombiano. Envíos a todo Monterrey en 24-48 hrs."/>
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root {
+      --verde: #2E4A3D;
+      --dorado: #BFA56D;
+      --beige: #E8E0D3;
+      --blanco: #FFFFFF;
+      --gris: #f8f8f8;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Montserrat', sans-serif; background:var(--gris); color:#333; }
+    
+    /* Navegación fija */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: rgba(46,74,61,0.97);
+      padding: 15px 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+    nav .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+    nav ul { display:flex; gap:30px; list-style:none; }
+    nav a { color:white; text-decoration:none; font-weight:500; }
+    .lang-switch { color:white; cursor:pointer; font-weight:600; }
+
+    /* Hero */
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1606890658317-d0897f17e88f?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') center/cover;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 20px;
+    }
+    h1 { font-family: 'Playfair Display', serif; font-size: 5rem; }
+    .btn { 
+      background: var(--dorado); color:#000; padding:15px 40px; 
+      border-radius:50px; text-decoration:none; font-weight:600;
+      display:inline-block; margin:20px; transition:0.3s;
+    }
+    .btn:hover { transform:scale(1.05); }
+
+    /* WhatsApp flotante */
+    .whatsapp-float {
+      position:fixed; bottom:20px; right:20px; background:#25D366; 
+      color:white; width:60px; height:60px; border-radius:50%; 
+      display:flex; align-items:center; justify-content:center; 
+      font-size:30px; box-shadow:0 4px 15px rgba(0,0,0,0.3); z-index:999;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0% {box-shadow:0 0 0 0 rgba(37,211,102,0.7);} 70% {box-shadow:0 0 0 15px rgba(37,211,102,0);} 100% {box-shadow:0 0 0 0 rgba(37,211,102,0);} }
+
+    section { padding:90px 20px; }
+    .container { max-width:1300px; margin:0 auto; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:40px; margin-top:50px; }
+    .card { background:white; border-radius:15px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.1); text-align:center; transition:0.3s; }
+    .card:hover { transform:translateY(-10px); }
+    .precio { font-size:2.2rem; color:var(--dorado); font-weight:700; }
+
+    /* Carrito */
+    .cart-icon { position:relative; cursor:pointer; }
+    .cart-count { position:absolute; top:-10px; right:-10px; background:#e74c3c; color:white; border-radius:50%; width:22px; height:22px; font-size:12px; display:flex; align-items:center; justify-content:center; }
+
+    footer { background:var(--verde); color:white; text-align:center; padding:60px 20px; }
+
+    @media (max-width:768px) { h1{font-size:3.5rem;} nav ul{flex-direction:column; gap:15px;} }
+  </style>
+</head>
+<body>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/5218112345678?text=¡Hola!%20Quiero%20comprar%20Avocafé%20en%20Monterrey" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Navegación -->
+  <nav>
+    <div class="container">
+      <h3 style="color:white;">Avocafé</h3>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#producto">Producto</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#tienda">Tienda</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="lang-switch" onclick="toggleLang()">🇲🇽 ES / 🇺🇸 EN</div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="inicio">
+    <h1 data-es="Avocafé" data-en="Avocafé">Avocafé</h1>
+    <p data-es="Jabón exfoliante líquido 100% natural de aguacate y café colombiano" 
+       data-en="100% natural liquid exfoliating soap with Colombian avocado & coffee">
+      Jabón exfoliante líquido 100% natural de aguacate y café colombiano
+    </p>
+    <h2 data-es="De Colombia a Monterrey" data-en="From Colombia to Monterrey">
+      De Colombia a Monterrey
+    </h2>
+    <a href="#tienda" class="btn">Comprar ahora – $199 MXN</a>
+  </header>
+
+  <!-- Producto -->
+  <section id="producto" style="background:white;">
+    <div class="container">
+      <h2 data-es="Nuestro jabón exfoliante premium" data-en="Our premium exfoliating soap">
+        Nuestro jabón exfoliante premium
+      </h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1559598467-f8b76c5b3551?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Avocafé" style="width:100%;height:350px;object-fit:cover;">
+          <div style="padding:30px;">
+            <h3>Avocafé Original • 250 ml</h3>
+            <div class="precio">$199 MXN</div>
+            <p><s>$280 MXN</s> – Precio de lanzamiento</p>
+            <button class="btn" onclick="addToCart('Avocafé Original',199)">Añadir al carrito</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1596462502278-7b2e3c3d73a2?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Pack" style="width:100%;height:350px;object-fit:cover;">
+          <div style="padding:30px;">
+            <h3>Pack x3 + Envío Gratis</h3>
+            <div class="precio">$519 MXN</div>
+            <p>(Solo $173 c/u)</p>
+            <button class="btn" onclick="addToCart('Pack x3',519)">Comprar pack</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios" style="background:var(--gris);">
+    <div class="container">
+      <h2 data-es="¿Por qué elegir Avocafé?" data-en="Why choose Avocafé?">
+        ¿Por qué elegir Avocafé?
+      </h2>
+      <div class="grid">
+        <div style="text-align:center; padding:30px;">
+          <h3 style="color:var(--dorado);">100% Natural</h3>
+          <p>Aguacate y café colombiano</p>
+        </div>
+        <div style="text-align:center; padding:30px;">
+          <h3 style="color:var(--dorado);">Eco-friendly</h3>
+          <p>Envase reciclable + etiqueta biodegradable</p>
+        </div>
+        <div style="text-align:center; padding:30px;">
+          <h3 style="color:var(--dorado);">Envío 24-48 hrs</h3>
+          <p>A todo Monterrey y zona metropolitana</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Checkout simulado -->
+  <section id="tienda" style="background:white;">
+    <div class="container" style="text-align:center;">
+      <h2>Finalizar compra</h2>
+      <p style="font-size:1.4rem; margin:30px 0;">Métodos de pago seguros:</p>
+      <div style="margin:40px 0;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Visa_Inc._logo.svg" alt="Visa" height="40" style="margin:0 15px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" height="40" style="margin:0 15px;">
+        <img src="https://logodownload.org/wp-content/uploads/2019/10/oxxo-logo-1.png" alt="OXXO" height="50" style="margin:0 15px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Mercado_Pago.svg" alt="Mercado Pago" height="40" style="margin:0 15px;">
+      </div>
+      <button class="btn" style="font-size:1.5rem; padding:20px 60px;" onclick="checkout()">
+        Pagar con <strong>Mercado Pago / Stripe</strong> (Demo)
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contacto">
+    <div class="container">
+      <h2>Avocafé México • Monterrey</h2>
+      <p>Proyecto académico – Universidad Colegio Mayor de Cundinamarca<br>
+         Carlos Baquero • Nicole Contreras • David Murcia • Jose Riaño</p>
+      <p>© 2025 Avocafé – Exportación viable a Monterrey, Nuevo León</p>
+    </div>
+  </footer>
+
+  <!-- Carrito en la navegación -->
+  <script>
+    let cart = [];
+    let total = 0;
+    
+    // Actualizar contador del carrito
+    function updateCartCount() {
+      document.getElementById('cart-count').textContent = cart.length;
+      document.getElementById('cart-total').textContent = '$' + total + ' MXN';
+    }
+
+    // Añadir al carrito
+    function addToCart(product, price) {
+      cart.push({product, price});
+      total += price;
+      updateCartCount();
+      alert(product + ' agregado al carrito 🛒');
+    }
+
+    // Checkout simulado
+    function checkout() {
+      if(cart.length === 0) return alert('Tu carrito está vacío');
+      alert(`¡Compra exitosa! 🎉\nTotal: $${total} MXN\nProductos: ${cart.map(i=>i.product).join(', ')}\nMétodo: Demo académica\n¡Gracias por elegir Avocafé!`);
+      cart = []; total = 0;
+      updateCartCount();
+    }
+
+    // Cambiar idioma
+    function toggleLang() {
+      document.querySelectorAll('[data-es]').forEach(el => {
+        const temp = el.textContent;
+        el.textContent = el.getAttribute(el.textContent === el.getAttribute('data-es') ? 'data-en' : 'data-es');
+      });
+    }
+
+    // Inicializar contador carrito
+    document.addEventListener('DOMContentLoaded', () => {
+      const nav = document.querySelector('nav .container');
+      nav.innerHTML += `
+        <div class="cart-icon" onclick="alert('Carrito:\\n${cart.length ? cart.map(i=>`${i.product} - $${i.price}').join('\\n') : 'Vacío'}\\nTotal: $${total} MXN')">
+          <i class="fas fa-shopping-cart" style="font-size:24px;color:white;"></i>
+          <span id="cart-count" class="cart-count">0</span>
+        </div>
+      `;
+    });
+  </script>
+
+</body>
+</html>
